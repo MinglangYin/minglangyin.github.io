@@ -39,7 +39,7 @@ Highlights:
   - [Communications of the ACM](https://cacm.acm.org/news/machine-learning-framework-integrates-geometry-into-fast-pde-solving/)
   - [MIT Tech Review (chinese)](https://www.mittrchina.com/news/detail/14546)
   - [Other Article 1](https://techxplore.com/news/2024-12-ai-complex-problems-faster-supercomputers.html#google_vignette), [Other Article 2](https://interestingengineering.com/science/new-ai-model-outperforms-supercomputers)
-
+<!-- 
 <details markdown="1">
 <summary><b>Older News</b></summary>
 
@@ -79,4 +79,4 @@ Highlights:
 - (Oct. 2020) New paper [Physics-Informed Neural Networks for Nonhomogeneous Material Identification in Elasticity Imaging](https://arxiv.org/abs/2009.04525).
 - (May. 2020) New paper [Non-invasive Inference of Thrombus Material Properties with Physics-informed Neural Networks](https://www.sciencedirect.com/science/article/abs/pii/S004578252030788X).
 
-
+ -->
