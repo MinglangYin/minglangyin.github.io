@@ -73,7 +73,7 @@ Highlights:
 - (Jan. 2022) Finalist of the Distinguished Fellows Position, Department of Biomedical Engineering, Johns Hopkins University.
 - (Jan. 2022) Our new paper of PINNs for fluid mechanics, [Physics-informed neural networks (PINNs) for fluid mechanics: A review](https://link.springer.com/article/10.1007/s10409-021-01148-1).
 - (Oct. 2021) Conference Presentation: 2021 IACM Computational Fluids Conference, Imaging-Driven Inference of Biomaterial Properties with Physics-Informed Neural Networks
-- (Aug. 2021) Invited talk: Northwestern Polytechnical University, [Physics-Informed Machine Learning and its Application in Multiscale Modeling]().
+<!-- - (Aug. 2021) Invited talk: Northwestern Polytechnical University, [Physics-Informed Machine Learning and its Application in Multiscale Modeling](). -->
 - (Aug. 2021) Invited talk: Parallel-in-Time (PinT) Workshop [Time parallel in PDEs using machine learning tools](https://conferences.math.mtu.edu/pint2021/program/).
 - (Jan. 2021) New paper [Multiscale Parareal Algorithm for Long-Time Mesoscopic Simulations of Microvascular Blood Flow in Zebrafish](https://link.springer.com/article/10.1007/s00466-021-02062-w).
 - (Oct. 2020) New paper [Physics-Informed Neural Networks for Nonhomogeneous Material Identification in Elasticity Imaging](https://arxiv.org/abs/2009.04525).
